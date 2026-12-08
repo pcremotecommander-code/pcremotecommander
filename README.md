@@ -22,7 +22,7 @@
   <a href="https://github.com/pcremotecommander-code/pcremotecommander/issues">Support</a>
 </p>
 
-> **Current public npm beta: 0.7.0-beta.49.** The beta channel is updated independently from the GitHub default `latest` tag. Use `@beta` for the PCRC beta installer.
+> **Current version: 0.7.0-beta.51.11** (official). Install or update with `npx --yes pcremotecommander@beta setup`. [What's new in 51.11](https://github.com/pcremotecommander-code/pcremotecommander/releases/tag/v0.7.0-beta.51.11).
 
 ## What is PCRC?
 
@@ -40,17 +40,13 @@ On the computer you want to connect, install Node.js 20+ and run:
 npx --yes pcremotecommander@beta setup
 ```
 
-Or use the short alias:
-
-```powershell
-npx --yes pcrc@beta setup
-```
+Just trying it once? On Windows, run `npx --yes pcremotecommander@beta` without `setup`. PCRC then runs only in that terminal window and stops when you close it; nothing stays installed in the background.
 
 1. Sign in to your PCRC account when the pairing page opens.
 2. Compare the code shown in the terminal with the code in the browser.
 3. Review the computer name and requested permissions. Approve only the request you started.
 4. Select the connected computer in the [PCRC dashboard](https://pc-remote-commander.pcremotecommander.workers.dev/devices).
-5. Keep the terminal open while using PCRC. Press `Ctrl+C` to disconnect.
+5. You can close the terminal. Setup keeps PCRC running in the background (look for the PCRC icon in the tray) and starts it again when you sign in to Windows.
 
 The first setup downloads and verifies the runtime. Later runs reuse the installed version. See the [full installation guide](https://github.com/pcremotecommander-code/pcremotecommander/blob/main/docs/install.md).
 

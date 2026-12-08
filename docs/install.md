@@ -8,14 +8,16 @@ Use Windows 10/11 with [Node.js 20+ and npm](https://nodejs.org/en/download). Ru
 npx --yes pcremotecommander@beta setup
 ```
 
-Prefer a double-click launcher? [Download Start-PCRC.cmd](https://pc-remote-commander.pcremotecommander.workers.dev/install/Start-PCRC.cmd), save it to your desktop and double-click it. First use prepares missing Node.js and the bundled runtime. Use that same file for daily reconnects and keep its terminal open. This small launcher requires internet.
+Prefer a double-click launcher? [Download Start-PCRC.cmd](https://pc-remote-commander.pcremotecommander.workers.dev/install/Start-PCRC.cmd), save it to your desktop and double-click it. First use prepares missing Node.js and the bundled runtime. After setup, PCRC runs in the background (PCRC icon in the tray) and starts with Windows, so there is nothing to run each day. This small launcher requires internet.
 
 
 The launcher downloads a versioned runtime, checks its pinned SHA-256 and installs bundled Python in your user profile. If Node.js/npx is missing, use the fallback installer below; it prepares verified portable Node.js and continues setup. Allow time for the first download; later launches reuse the installation.
 
-Open the approval link in your **PUBLIC browser**, sign in with your own GitHub account, compare both codes and review the permissions. Standard setup requests file, command, browser and desktop control. Approve only a request you started. Keep **Use this computer for AI tools** checked to select it automatically. The dashboard should show **Online**, **Control approved** and **Selected for AI tools**.
+Open the approval link in your **PUBLIC browser**, sign in to your PCRC account (email or GitHub), compare both codes and review the permissions. Standard setup requests file, command, browser and desktop control. Approve only a request you started. Keep **Use this computer for AI tools** checked to select it automatically. The dashboard should show **Online**, **Control approved** and **Selected for AI tools**.
 
-Keep the terminal open. Ctrl+C disconnects. A valid saved pairing reconnects when you run the same command. Revoked credentials trigger a fresh approval. Previously read-only devices cannot gain control without fresh consent; if needed, revoke that device on Devices and rerun the same command. Beta.8 and newer automatically request fresh full-control approval when the saved grant is limited. Beta.9 also detects a saved pairing for an older gateway and opens fresh approval on the current service; it replaces that saved identity only after approval.
+You can close the terminal: setup keeps PCRC running in the background and reconnects it at every Windows sign-in with the saved pairing. Use the PCRC tray icon to open the dashboard, update PCRC or exit it. Revoking the computer on the dashboard stops PCRC, ends any AI commands still running and closes the tray; run the setup command again to pair it again.
+
+Just trying it once? On Windows, run `npx --yes pcremotecommander@beta` without `setup`. PCRC then runs only in that terminal window and stops when you close it; nothing stays installed in the background.
 
 If the short command does not work:
 
