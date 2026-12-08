@@ -115,19 +115,9 @@ Read the [security notes](https://github.com/pcremotecommander-code/pcremotecomm
 
 PCRC is beta software and has not completed an independent production security certification. Features, limits and compatibility can change. Review the current release notes and test the exact version you install.
 
-## Repository structure
+## About this repository
 
-| Path | Purpose |
-| --- | --- |
-| `src/jan_mcp_commander/` | Local agent and computer-control implementation. |
-| `deploy/mcp-task-server/` | MCP tool catalog, schemas and task coordination server. |
-| `deploy/cloudflare/worker/` | Gateway, OAuth, dashboard and service routes. |
-| `deploy/npm/launcher/` | Public npm launcher and platform setup. |
-| `scripts/` | Build, packaging and release validation. |
-| `tests/` | Regression and acceptance tests. |
-| `docs/` | Installation, security, development and release documentation. |
-
-The repository uses `main` for accepted public documentation/release work and `next` for the runtime development baseline and upcoming verification batches. See the [release process](https://github.com/pcremotecommander-code/pcremotecommander/blob/next/docs/release-process.md).
+This public repository holds PCRC's documentation, release notes and the public npm launcher. The PCRC service and the local agent are proprietary software; see [LICENSE.txt](LICENSE.txt).
 
 ## Roadmap
 
