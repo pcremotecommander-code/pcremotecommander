@@ -83,11 +83,6 @@ Create a disposable folder in the approved workspace. Ask your assistant to insp
 
 If a tool fails, check the agent is running, the correct device is selected, and both device permissions and client OAuth include control. Never post tokens, private files or pairing URLs in public issues. Actual ChatGPT/Claude/Cursor round trips on a second PC remain release acceptance checks; these instructions are not a claim they have all passed.
 
+## Status and troubleshooting
 
-## One-command terminal status (beta.9)
-
-For setup and later sessions, use the same setup command at the top of this guide. MCP, CLI and skills are installed together. A signed device connection verifies the paired account; the terminal shows its username and account ID, ONLINE and Ready. Browser sign-in cookies are not used as a replacement for the device key.
-
-While connected, an interactive terminal shows numbered request/result previews. Recognized secret fields, authentication values and images are omitted; previews are bounded and may still contain private task content. They are displayed locally and are not written to a separate trace file. Keep screen sharing and terminal scrollback in mind.
-
-If connectivity fails, the terminal reports OFFLINE and retries with bounded backoff. Once the connection is restored it returns to ONLINE/Ready. It never replays a command with an uncertain result automatically. Revoked access, account closure and the session lease are handled separately. An older-gateway pairing opens fresh approval on the current service and is replaced only after approval.
+Left-click the PCRC tray icon for its status panel: connection, version, and buttons to open the dashboard, pause AI access, update, reconnect, run diagnostics, open the workspace folder or view the activity log. If PCRC shows as offline, check that the computer is connected to the internet; it reconnects by itself and never replays a command with an uncertain result.
