@@ -1,8 +1,15 @@
-# PC Remote Commander staging beta
+# PC Remote Commander launcher
 
-On Windows with Node.js 20 or newer, run `npx --yes pcremotecommander@beta setup`. The launcher downloads a fixed, versioned runtime archive from the [public staging site](https://pc-remote-commander-staging.pcremotecommander.workers.dev/devices), verifies its pinned SHA-256 before unpacking or running it, and caches it under your Windows user profile. The runtime includes Python; a separate Python installation is not needed.
+Current version: **0.7.0-beta.51.11** (official). The published launcher is the [`pcremotecommander` npm package](https://www.npmjs.com/package/pcremotecommander).
 
-Setup asks you to choose read-only or full computer control. It then opens a matching-code approval page on the public staging site. Review the computer name and requested permissions before approving. Keep the agent terminal running while an MCP client or the local CLI uses the computer. The agent uses your Windows account privileges.
+On the computer you want to connect, with Node.js 20 or newer, run:
 
-This is a staging beta. It has not completed a production security or reliability review. Use an isolated workspace for testing.
+```powershell
+npx --yes pcremotecommander@beta setup
+```
 
+The launcher downloads a fixed, versioned runtime from the [PCRC website](https://pc-remote-commander.pcremotecommander.workers.dev/), verifies its pinned SHA-256 before unpacking or running it, and caches it in your user profile. The Windows runtime includes Python. Setup opens a matching-code approval page, then keeps PCRC running in the background and starts it at each sign-in.
+
+Just trying it once? On Windows, run `npx --yes pcremotecommander@beta` without `setup`. PCRC then runs only in that terminal window and stops when you close it; nothing stays installed in the background.
+
+On Linux and macOS, the same command runs the full setup. See the [installation guide](../docs/install.md).
